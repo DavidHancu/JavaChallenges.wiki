@@ -1,3 +1,3 @@
 # Articles
 ## Beginner Topics
-* (ArrayList)[]
+* (ArrayList)[https://github.com/DavidHancu/JavaChallenges/wiki/ArrayList]
